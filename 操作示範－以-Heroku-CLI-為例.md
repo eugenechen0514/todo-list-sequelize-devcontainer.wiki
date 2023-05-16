@@ -12,6 +12,6 @@
 3. 在 VS Code 中，打開 "Command Palette"，選擇 "Dev Containers: Rebuild and Reopen in Container" 
 4. 等待遠端環境建置完成
 
-
+# 操作示範－以 Heroku CLI 為例 
 https://github.com/eugenechen0514/todo-list-sequelize/assets/20304035/f13358ef-ffe0-42b7-b7ea-d384cbb704b6
 
